@@ -71,7 +71,7 @@ function render(code) {
   const article = document.querySelector('#policy');
   article.innerHTML = `<h1>${text.title}</h1>
     <h2>${text.controller}</h2>
-    <p>Silke Poelmann<br>Sonnenstraße 6<br>26842 Ostrhauderfehn<br>${country}<br><a href="mailto:support@audimago.com">support@audimago.com</a></p>
+    <p>Silke Poelmann<br>Am Dörrchen 2<br>35102 Lohra<br>${country}<br><a href="mailto:support@audimago.com">support@audimago.com</a></p>
     <h2>${text.appTitle}</h2><p>${text.app}</p>
     <h2>${text.mailTitle}</h2><p>${text.mail}</p>
     <h2>${text.webTitle}</h2><p>${text.web} <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">${text.github}</a>.</p>
